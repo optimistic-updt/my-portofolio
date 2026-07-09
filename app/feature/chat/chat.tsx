@@ -57,7 +57,7 @@ export const Chat: FC = () => {
 
   return (
     // TODO bottom on mobile
-    <Drawer.Root direction="right">
+    <Drawer.Root direction="bottom">
       <Drawer.Trigger className="fixed bottom-4 right-4 rounded-full bg-primary size-12 p-3.5 text-white flex items-center justify-center">
         <span className="sr-only">Open Chat</span>
         {/* outline full */}
